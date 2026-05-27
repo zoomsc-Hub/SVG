@@ -14,7 +14,7 @@
   fill: blue;
   stroke-width: 5px;
   stroke: black;
-  animation: change-color-move 6s infinite;
+  animation: change-color-move 3.5s infinite;
 
 }
 
@@ -28,7 +28,7 @@
   0% {
     fill: red;
     stroke: black;
-    cx: 75;
+    transform: translateX(-150px);
   }
 
   25% {
@@ -40,7 +40,7 @@
   50% {
     fill: blue;
     stroke: orange;
-    cx: 400;
+
   }
 
   75% {
@@ -52,6 +52,6 @@
   100% {
     fill: red;
     stroke: black;
-    cx: 75;
+    transform: translateX(100%);
   }
 }
