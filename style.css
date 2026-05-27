@@ -1,0 +1,57 @@
+.square {
+  fill: red;
+  stroke-width: 5px;
+  stroke: orange;
+}
+
+.rectangle {
+  fill: green;
+  stroke-width: 5px;
+  stroke: purple;
+}
+
+.circle {
+  fill: blue;
+  stroke-width: 5px;
+  stroke: black;
+  animation: change-color-move 6s infinite;
+
+}
+
+.ellipse {
+  fill: yellow;
+  stroke-width: 5px;
+  stroke: blue;
+}
+
+@keyframes change-color-move {
+  0% {
+    fill: red;
+    stroke: black;
+    cx: 75;
+  }
+
+  25% {
+    fill: green;
+    stroke: purple;
+
+  }
+
+  50% {
+    fill: blue;
+    stroke: orange;
+    cx: 400;
+  }
+
+  75% {
+    fill: yellow;
+    stroke: red;
+
+  }
+
+  100% {
+    fill: red;
+    stroke: black;
+    cx: 75;
+  }
+}
